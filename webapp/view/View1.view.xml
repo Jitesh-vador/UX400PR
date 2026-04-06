@@ -1,0 +1,19 @@
+<mvc:View controllerName="demo.practice.ux402practice.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <VBox 
+        class = "sapUiSmallMargin"
+        justifyContent="Center"
+        alignContent="Center">
+
+        <Title text= "Dynamic Button Text Binding" class="sapUiSmallMarginBottom" />
+
+        <Button 
+            text = "{/buttonText}"
+            type = "Emphasized"
+            press= "onButtonPress"
+            width = "12rem"
+           />
+    
+    </VBox>
+</mvc:View>

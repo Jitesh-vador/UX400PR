@@ -1,0 +1,28 @@
+<mvc:View controllerName="demo.practice.ux402practice.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App >
+    <VBox 
+        class = "sapUiSmallMargin"
+        justifyContent="Center"
+        alignContent="Center"
+        width = "20rem">
+
+        <Title text= "Button enable/disbale" class="sapUiSmallMarginBottom" />
+
+        <Input 
+            id = "inputField"
+            placeholder="Enter Text"
+            liveChange="onInputChange"/>
+
+        <Button 
+            id = "submitButton"
+            text = "Submit"
+            type = "Emphasized"
+            enabled="false"
+            press = "onSubmit"
+            class = "sapUiSmallMargin"/>
+    
+    </VBox>
+    </App>
+</mvc:View>

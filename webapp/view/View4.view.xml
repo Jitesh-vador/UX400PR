@@ -1,0 +1,33 @@
+<mvc:View controllerName="demo.practice.ux402practice.controller.View4"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App >
+    <VBox 
+        class = "sapUiSmallMargin"
+        justifyContent="Center"
+        alignContent="Center"
+        width = "20rem">
+
+        <Title text= "Password show hide" class="sapUiSmallMarginBottom" />
+
+        <Input 
+            id = "passInput"
+            value = "{/password}"
+            type="{/inputType}"
+            liveChange="onLiveChange"
+            placeholder="Enter Password"/>
+
+        <Text 
+            text = "Length : {/length} "
+            class = "sapUiSmallMarginTop"/>
+
+        <Button 
+    text="{/buttonText}"
+    type="Emphasized"
+    press="onTogglePassword"
+    class = "sapUiSmallMarginTop"
+/>
+    
+    </VBox>
+    </App>
+</mvc:View>
