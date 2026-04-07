@@ -13,7 +13,7 @@ sap.ui.define([
 
         },
         onSubmit : function (){
-            MessageToast.show("Button Press karega laadle");
+            MessageToast.show("Button Press karega");
         }
     });
 });
